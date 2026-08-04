@@ -1,65 +1,127 @@
-# 🖥 Task 01 - Ubuntu Server Setup
+# 🏗 Ubuntu Server Foundation Architecture
 
-## 📖 Scenario
 
-Yangi Ubuntu Server olindi.
+![alt text](01-linux-foundation/task-09-log-analysis/screenshots/ProjectFull.png)
 
-Maqsad — serverni DevOps muhiti uchun tayyorlash.
 
----
+## 📖 Diagram haqida
 
-## 🎯 Objective
-
-Serverni keyingi Docker, Kubernetes va Monitoring bosqichlariga tayyorlash.
+Quyidagi diagramma ushbu loyihaning umumiy ish jarayonini ko'rsatadi. Ubuntu Server o'rnatilgandan so'ng tizimni DevOps muhiti uchun tayyorlash bosqichlari ketma-ket bajariladi. Har bir bosqich keyingisiga poydevor bo'lib xizmat qiladi va yakunda server Docker, Kubernetes, Monitoring, CI/CD hamda boshqa DevOps texnologiyalarini o'rnatishga tayyor holatga keladi.
 
 ---
 
-## 🛠 Bajarilgan ishlar
+## 🔄 Ish jarayoni
 
-- Ubuntu tizimi yangilandi
-- Git o'rnatildi
-- Curl va Wget o'rnatildi
-- Htop va Btop o'rnatildi
-- Tree o'rnatildi
-- Vim o'rnatildi
-
----
-
-## 🔎 Verification
-
-Tizim tekshirildi.
-
-```bash
-hostnamectl
-```
-
-```bash
-lsb_release -a
-```
-
-```bash
-uname -r
-```
-
-```bash
-df -h
-```
-
-```bash
-free -h
+```text
+Ubuntu Server
+       │
+       ▼
+System Update
+       │
+       ▼
+Essential Packages
+       │
+       ▼
+Environment Configuration
+       │
+       ▼
+System Verification
+       │
+       ▼
+Ready for DevOps
 ```
 
 ---
 
-## 📚 Lessons Learned
+## 📌 Bosqichlar haqida
 
-- Ubuntu Serverni tayyorlash
-- Paketlarni yangilash
-- Tizim haqida ma'lumot olish
-- Server holatini tekshirish
+### 🖥 Ubuntu Server
+
+Loyiha yangi o'rnatilgan Ubuntu Server muhitidan boshlanadi. Bu server hali konfiguratsiya qilinmagan bo'lib, DevOps ish jarayonlari uchun tayyor emas.
 
 ---
 
-## ✅ Status
+### 🔄 System Update
 
-Completed ✔
+Birinchi bosqichda operatsion tizim yangilanadi.
+
+Maqsad:
+
+- Paketlar ro'yxatini yangilash
+- Xavfsizlik yangilanishlarini o'rnatish
+- Eski paketlarni yangilash
+- Tizimni barqaror holatga keltirish
+
+Natijada server eng so'nggi paketlar bilan ishlashga tayyor bo'ladi.
+
+---
+
+### 📦 Essential Packages
+
+Yangilashdan so'ng administrator uchun zarur bo'lgan asosiy dasturlar o'rnatiladi.
+
+Masalan:
+
+- Git
+- Curl
+- Wget
+- Vim
+- Htop
+- Btop
+- Tree
+
+Bu vositalar serverni boshqarish, monitoring qilish va keyingi DevOps loyihalarini bajarish uchun asos bo'ladi.
+
+---
+
+### ⚙ Environment Configuration
+
+Keyingi bosqichda ish muhiti tayyorlanadi.
+
+Bunda:
+
+- Terminal sozlanadi
+- Zarur konfiguratsiyalar tekshiriladi
+- Server administrator ishlashi uchun qulay holatga keltiriladi
+
+---
+
+### ✅ System Verification
+
+Barcha o'rnatilgan paketlar va konfiguratsiyalar tekshiriladi.
+
+Tekshiruv davomida:
+
+- Paketlar muvaffaqiyatli o'rnatilgani
+- Buyruqlar ishlayotgani
+- Tizim barqaror holatda ekani
+- Muhit keyingi bosqichlarga tayyorligi tasdiqlanadi
+
+---
+
+### 🚀 Ready for DevOps
+
+Yakuniy natijada Ubuntu Server to'liq tayyor holatga keladi.
+
+Endi ushbu server quyidagi texnologiyalarni o'rnatish uchun tayyor:
+
+- Docker
+- Docker Compose
+- Kubernetes
+- Helm
+- Terraform
+- Ansible
+- Jenkins
+- GitLab Runner
+- Prometheus
+- Grafana
+- Loki
+- Nginx
+
+---
+
+## 🎯 Yakuniy natija
+
+Ushbu diagramma loyiha davomida bajarilgan barcha asosiy bosqichlarni umumlashtiradi. Har bir bosqich keyingi bosqich uchun mustahkam poydevor yaratadi va yakunda professional DevOps muhitini qurishga xizmat qiladi.
+
+> **Ubuntu Server → Yangilash → Zarur paketlar → Muhitni sozlash → Tekshirish → DevOps uchun tayyor server**
