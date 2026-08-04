@@ -1,41 +1,45 @@
-# 📸 Verification
+# Server Setup
 
-## Hostname
+## Loyiha maqsadi
 
-![Hostname](screenshots/hostnamectl.png)
+Ubuntu Server'ni ishlab chiqarish (production) muhiti uchun boshlang'ich holatga tayyorlash.
 
----
+## Amalga oshirilgan ishlar
 
-## Ubuntu Version
+- Server haqida tizim ma'lumotlarini tekshirdim.
+- CPU va RAM konfiguratsiyasini aniqladim.
+- Disk hajmini tekshirdim.
+- Tarmoq konfiguratsiyasini tekshirdim.
+- Operatsion tizim versiyasini tasdiqladim.
 
-![Ubuntu Version](screenshots/lsb-release.png)
+## Foydalanilgan buyruqlar
 
----
+hostnamectl
 
-## Kernel Version
+lsb_release -a
 
-![Kernel](screenshots/uname-r.png)
+lscpu
 
----
+free -h
 
-## Disk Usage
+df -h
 
-![Disk](screenshots/df-h.png)
+ip a
 
----
+uname -r
 
-## Memory
+## Natija
 
-![Memory](screenshots/free-h.png)
+Server keyingi konfiguratsiyalar uchun tayyorlandi.
 
----
+## Screenshotlar
 
-## Network Interfaces
+![alt text](screenshots/df-h.png)
 
-![Network](screenshots/ip-a.png)
+![alt text](screenshots/free-h.png)
 
----
+![alt text](screenshots/hostnamectl.png)
 
-## CPU Information
+![alt text](screenshots/ip-a.png)
 
-![CPU](screenshots/lscpu.png)
+![alt text](screenshots/lsb-release.png)
